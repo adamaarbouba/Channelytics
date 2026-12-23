@@ -1,7 +1,7 @@
 # Clean Project Tree
 
 ```text
-Pipeline_Youtube_Analyze/
+Channelytics/
 ├── .env.example
 ├── .gitignore
 ├── Dockerfile

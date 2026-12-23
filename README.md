@@ -1,4 +1,6 @@
-# YouTube Data Pipeline
+# Channelytics
+
+*A Dockerized YouTube data pipeline.*
 
 A Dockerized Airflow pipeline that extracts YouTube channel data, stores raw JSON, builds a merged dataset, loads a PostgreSQL staging table, and cleans/upserts the data into a typed core table.
 
